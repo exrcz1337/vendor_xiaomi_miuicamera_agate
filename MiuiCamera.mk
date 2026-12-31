@@ -17,10 +17,11 @@ PRODUCT_DEXPREOPT_SPEED_APPS += \
 PRODUCT_COPY_FILES += \
     $(MIUICAMERA_PATH)/configs/privapp-permissions-miui.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-miui.xml
 
-# Shims and vendor HIDL dependencies
+# Overlays, shims, and vendor HIDL dependencies
 PRODUCT_PACKAGES += \
     android.hidl.memory.block@1.0.vendor \
     libgui_shim_miuicamera \
+    MiuiCameraIconOverlay
 
 # Sysconfig
 PRODUCT_COPY_FILES += \
