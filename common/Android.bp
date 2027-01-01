@@ -482,8 +482,9 @@ android_app_import {
 	apk: "proprietary/product/priv-app/MiuiCamera/MiuiCamera.apk",
 	overrides: ["Aperture", "Camera2", "GoogleCamera", "GoogleCameraGo"],
 	certificate: "platform",
+	enforce_uses_libs: false,
 	dex_preopt: {
-		enabled: false,
+		enabled: true,
 	},
 	privileged: true,
 	product_specific: true,
