@@ -46,3 +46,33 @@ vendor/lib64/vendor.xiaomi.hardware.misys@3.0.so
 vendor/lib64/vendor.xiaomi.hardware.misys@4.0.so
 vendor/lib64/libcheckpid.so
 vendor/lib64/liblogwrap_vendor.so
+
+# MiAlgoEngine plugins and dependencies (from V816.0.17.0.UKWMIXM agate)
+vendor/lib64/com.xiaomi.plugin.capbokeh.so
+vendor/lib64/com.xiaomi.plugin.dc.so
+vendor/lib64/com.xiaomi.plugin.depurple.so
+vendor/lib64/com.xiaomi.plugin.hdr.so
+vendor/lib64/com.xiaomi.plugin.ldc.so
+vendor/lib64/com.xiaomi.plugin.memcpy.so
+vendor/lib64/com.xiaomi.plugin.miaideblur.so
+vendor/lib64/com.xiaomi.plugin.miaihdr.so
+vendor/lib64/com.xiaomi.plugin.miaiie.so
+vendor/lib64/com.xiaomi.plugin.mibokeh.so
+vendor/lib64/com.xiaomi.plugin.mifragment.so
+vendor/lib64/com.xiaomi.plugin.misegment.so
+vendor/lib64/com.xiaomi.plugin.rawsuperlight.so
+vendor/lib64/com.xiaomi.plugin.skinbeautifier.so
+vendor/lib64/com.xiaomi.plugin.sr.so
+vendor/lib64/com.xiaomi.plugin.superlowlight.so
+vendor/lib64/com.xiaomi.plugin.supernight.so
+vendor/lib64/com.xiaomi.plugin.swflip.so
+vendor/lib64/com.xiaomi.plugin.tetrassr.so
+vendor/lib64/com.xiaomi.plugin.uwfusion.so
+vendor/lib64/libmiai_deblur.so
+vendor/lib64/librelight_only.so
+
+# Patched MiAlgoEngine libraries (from V816.0.17.0.UKWMIXM agate)
+# Renamed to avoid Kati install collision with vendor/xiaomi/agate and patched
+# to skip RefBase::~RefBase call-stack unwinds on embedded/stack MiaImageQueue objects
+# vendor/lib64/libmialgoeng_mi.so (from libmialgoengine.so)
+# vendor/lib64/libmialgoeng2_mi.so (from libmialgoengine2.so)

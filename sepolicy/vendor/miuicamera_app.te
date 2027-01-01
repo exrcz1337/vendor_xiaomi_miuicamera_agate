@@ -42,3 +42,22 @@ allow miuicamera_app apusys_device:chr_file ioctl;
 r_dir_file(miuicamera_app, vendor_camera_dump_file)
 allow miuicamera_app ion_device:chr_file rw_file_perms;
 allow miuicamera_app vendor_camera_dump_file:file { create write getattr open read };
+
+# MediaTek camera BGService / ISPHal / PostProc HIDL interfaces and binder calls
+hal_client_domain(miuicamera_app, hal_mtk_bgs)
+
+# Shared memory allocator, sync, JPEG, and APU/NPU devices matching MTK platform_app
+hal_client_domain(miuicamera_app, hal_allocator)
+allow miuicamera_app mdla_device:chr_file rw_file_perms;
+allow miuicamera_app proc_mtk_jpeg:file rw_file_perms;
+allowxperm miuicamera_app proc_mtk_jpeg:file ioctl {
+    JPG_BRIDGE_DEC_IO_LOCK
+    JPG_BRIDGE_DEC_IO_WAIT
+    JPG_BRIDGE_DEC_IO_UNLOCK
+};
+allow miuicamera_app sw_sync_device:chr_file rw_file_perms;
+allow miuicamera_app vpu_device:chr_file rw_file_perms;
+get_prop(miuicamera_app, vendor_mtk_cam_security_prop)
+
+# Silence per-frame dmabuf getattr denials from CameraRenderThr
+allow miuicamera_app unlabeled:filesystem getattr;

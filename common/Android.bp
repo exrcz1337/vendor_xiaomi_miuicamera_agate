@@ -537,3 +537,419 @@ prebuilt_etc_xml {
 	sub_dir: "vintf/manifest",
 	soc_specific: true,
 }
+
+//
+// MiAlgoEngine plugins and dependencies
+//
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.capbokeh",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.capbokeh.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.dc",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.dc.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.depurple",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.depurple.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.hdr",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.hdr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.ldc",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.ldc.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.memcpy",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.memcpy.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.miaideblur",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.miaideblur.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.miaihdr",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.miaihdr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.miaiie",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.miaiie.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.mibokeh",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.mibokeh.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.mifragment",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.mifragment.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.misegment",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.misegment.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.rawsuperlight",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.rawsuperlight.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.skinbeautifier",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.skinbeautifier.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.sr",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.sr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.superlowlight",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.superlowlight.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.supernight",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.supernight.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.swflip",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.swflip.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.tetrassr",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.tetrassr.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "com.xiaomi.plugin.uwfusion",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/com.xiaomi.plugin.uwfusion.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmiai_deblur",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmiai_deblur.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "librelight_only",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/librelight_only.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+//
+// Patched MiAlgoEngine libraries (skip RefBase::~RefBase call-stack unwinds
+// on embedded/stack MiaImageQueue members never managed by sp<>)
+//
+cc_prebuilt_library_shared {
+	name: "libmialgoeng_mi",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmialgoeng_mi.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
+	name: "libmialgoeng2_mi",
+	owner: "xiaomi/miuicamera",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libmialgoeng2_mi.so"],
+		},
+	},
+	compile_multilib: "64",
+	soc_specific: true,
+	check_elf_files: false,
+	prefer: true,
+}

@@ -65,7 +65,8 @@ function blob_fixup() {
             "${PATCHELF}" --add-needed "libgui_shim_miuicamera.so" "${2}"
             ;;
         product/priv-app/MiuiCamera/MiuiCamera.apk | \
-            product/priv-app/ExtraPhotoGlobal/ExtraPhotoGlobal.apk)
+            product/priv-app/ExtraPhotoGlobal/ExtraPhotoGlobal.apk | \
+            vendor/lib64/librelight_only.so)
             [ "$2" = "" ] && return 0
             split --bytes=49M -d "$2" "$2".part
             ;;
